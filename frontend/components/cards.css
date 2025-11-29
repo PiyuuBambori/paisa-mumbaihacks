@@ -1,0 +1,24 @@
+.glass-cards {
+  background: rgb(20, 20, 20);
+  border: 1px solid white;
+  border-radius: 45px;
+  padding: 1.5rem;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-height: 0;
+  overflow: hidden;
+  overflow-y: scroll;
+}
+
+
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: #fff;
+  text-align: center;
+  flex-shrink: 0; 
+}

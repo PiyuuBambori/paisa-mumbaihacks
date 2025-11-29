@@ -1,0 +1,14 @@
+.systemlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  width: 8rem;       /* w-32 */
+  height: 8rem;      /* h-32 */
+ background: linear-gradient(140deg, rgba(94, 94, 94, 0.31) 4%, rgba(255, 255, 255, 0) 31%);/* bg-  → default white */
+  border-radius: 9999px; /* rounded-full */
+  border: 1px;
+  border-color: white;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.682); /* shadow-md */
+}

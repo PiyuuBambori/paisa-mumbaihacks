@@ -1,0 +1,36 @@
+.table-container {
+  width: 100%;
+  max-height: 380px;
+  overflow-x: auto;
+  border: rgb(156, 156, 156) 1px solid;
+  border-radius: 10px;
+}
+
+.simple-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  color: #ffffff;
+}
+
+.simple-table th,
+.simple-table td {
+  text-align: left;
+  padding: 0.75rem 1rem;
+}
+/* Make header sticky */
+.simple-table thead th {
+  position: sticky;
+  top: 0;
+  background-color: rgb(113, 113, 113);
+  z-index: 20;
+}
+
+.simple-table tbody tr {
+  border-bottom: 1px solid rgb(156, 156, 156);
+  transition: background-color 0.2s ease-in-out;
+}
+
+.simple-table tbody tr:hover {
+  background-color: rgb(80, 80, 80);
+}

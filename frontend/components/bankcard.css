@@ -1,0 +1,59 @@
+.bank-card {
+  position: relative;
+  width: 540px;
+  height: 300px;
+  border: 1px solid white;
+  border-radius: 45px;
+  overflow: hidden;
+  color: white;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease-in-out;
+}
+
+.bank-card:hover {
+  transform: translateY(-5px);
+}
+
+.bank-card-bg {
+  object-fit: cover;
+  z-index: 0;
+}
+
+.bank-card-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  z-index: 1;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(4px);
+}
+
+.bank-card-name {
+  font-weight: 600;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+}
+
+.bank-card-number {
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+}
+
+.bank-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.bank-card-holder {
+  font-weight: 500;
+}
+
+.bank-card-expiry {
+  font-family: monospace;
+}

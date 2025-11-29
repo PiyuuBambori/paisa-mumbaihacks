@@ -1,0 +1,45 @@
+.glass-card-2 {
+  background: linear-gradient(140deg, rgba(94, 94, 94, 0.31) 4%, rgba(255, 255, 255, 0) 31%);
+  border-radius: 45px;
+  padding: 1.5rem;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-height: 0;
+  position: relative;
+}
+
+.glass-card-2::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 45px;
+  padding: 1px; /* This creates the border width */
+  background: linear-gradient(to bottom, white, transparent);
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: #fff;
+  text-align: center;
+  flex-shrink: 0; 
+  font-family: var(--wallet-heading-font);
+}
+
+.card-content-2{
+  object-fit: contain;
+  justify-items: center;
+}

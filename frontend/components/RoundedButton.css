@@ -1,0 +1,16 @@
+.rounded-btn {
+  background: black;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  width: min-content;
+  height: min-content;
+  margin: 4px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+.rounded-btn-img {
+  max-height: 40px;
+  max-width: 40px;
+  object-fit: contain;
+}

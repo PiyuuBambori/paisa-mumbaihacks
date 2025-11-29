@@ -1,0 +1,10 @@
+.section2 {
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  align-items: flex-start;
+  width: 100%;
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+

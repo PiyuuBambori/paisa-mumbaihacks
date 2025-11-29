@@ -1,0 +1,17 @@
+.glass-card2-orange {
+  background: #ffc900;
+  border: 1px solid transparent;
+  border-radius: 45px;
+  padding: 1.5rem;
+  color: white;
+  max-width: 100%;
+  flex-direction: column;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: #fff;
+  text-align: center;
+}
